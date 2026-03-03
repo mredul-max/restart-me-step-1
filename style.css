@@ -1,0 +1,17 @@
+.From {
+    
+    font-size: larger;
+    margin: 0;
+    padding: 0;
+    
+
+}
+.textarea{
+    width: 75%;
+    height: 200px;
+    padding: 10px;
+}
+.submit-button{
+margin: 2px;
+
+}
